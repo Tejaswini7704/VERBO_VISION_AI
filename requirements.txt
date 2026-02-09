@@ -1,0 +1,11 @@
+ultralytics
+transformers
+torch
+torchvision
+pillow
+numpy
+opencv-python
+SpeechRecognition
+pyttsx3
+gtts
+pydub
